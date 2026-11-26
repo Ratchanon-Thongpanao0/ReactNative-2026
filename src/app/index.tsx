@@ -46,6 +46,10 @@ export default function Index() {
           <Text style={styles.linkText}>Ex12</Text>
         </Link>
       </View>
+      <Link href="/test-components" style={styles.link}>
+        <Text style={styles.linkText}>Test Components</Text>
+      </Link>
+
     </ScrollView>
   );
 }
