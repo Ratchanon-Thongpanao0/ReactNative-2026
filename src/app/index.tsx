@@ -74,9 +74,14 @@ export default function Index() {
         <Link href="/travel" style={styles.link}>
         <Text style={styles.linkText}>Travel</Text>
       </Link>
-      <Link href="/resort" style={styles.link}>
-        <Text style={styles.linkText}>Resort</Text>
-      </Link>
+        <Link href="/resort" style={styles.link}>
+          <Text style={styles.linkText}>Resort</Text>
+        </Link>
+
+        {/* Week 4 - React Native State */}
+        <Link href="/health" style={styles.link}>
+          <Text style={styles.linkText}>Health</Text>
+        </Link>
       </View>
     </ScrollView>
   );
