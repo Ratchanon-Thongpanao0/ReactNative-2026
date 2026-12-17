@@ -1,0 +1,61 @@
+import React from "react";
+import { TextInput, View } from "react-native";
+import MyIcon from "../week3/MyIcon";
+
+export default function HomeIconMenu() {
+  return (
+    <View
+      style={{
+        marginHorizontal: 20,
+        marginTop: -50,
+        padding: 20,
+        borderWidth: 1,
+        borderColor: "gray",
+        borderRadius: 20,
+        backgroundColor: "white",
+      }}
+    >
+      {/* View ก้อนที่ 1: Search Box */}
+      <View
+        style={{
+          backgroundColor: "#eeeeee",
+          padding: 10,
+          borderRadius: 10,
+        }}
+      >
+        <TextInput
+          style={{ fontSize: 20 }}
+          placeholder="What're you looking for ?"
+        />
+      </View>
+
+      {/* View ก้อนที่ 2: แถวที่ 1 */}
+      <View
+        style={{
+          flexDirection: "row",
+          marginTop: 10,
+          justifyContent: "space-around",
+        }}
+      >
+        <MyIcon title="xxx" name="question" size={30} color="orange" />
+        <MyIcon title="xxx" name="question" size={30} color="orange" />
+        <MyIcon title="xxx" name="question" size={30} color="orange" />
+        <MyIcon title="xxx" name="question" size={30} color="orange" />
+      </View>
+
+      {/* View ก้อนที่ 3: แถวที่ 2 */}
+      <View
+        style={{
+          flexDirection: "row",
+          marginTop: 10,
+          justifyContent: "space-around",
+        }}
+      >
+        <MyIcon title="xxx" name="question" size={30} color="orange" />
+        <MyIcon title="xxx" name="question" size={30} color="orange" />
+        <MyIcon title="xxx" name="question" size={30} color="orange" />
+        <MyIcon title="More" name="ellipsis" size={30} color="orange" />
+      </View>
+    </View>
+  );
+}
